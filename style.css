@@ -1,0 +1,43 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(236, 210, 178);
+    border: 7px solid rgb(199, 173, 141);
+    border-radius: 15px;
+}
+.chwytliwytekscik{
+    font-size: 25px;
+    color: aqua;
+    text-shadow: 2px 2px 4px #000000;
+}
+#s1{
+    justify-content: flex-start;
+    height: 99%;
+    width: 25%;
+    border: 1px solid rgb(236, 210, 178);
+    border-radius: 15px;
+}
+#s2{
+    justify-content: flex-end;
+    height: 99%;
+    width: 25%;
+    border: 1px solid rgb(236, 210, 178);
+    border-radius: 15px;
+}
+.skrol {
+    height: 250px;
+    width: 50%;
+    overflow-y: scroll;
+}
+.tekst{
+    width: auto;
+  
+}
+.sticky{
+    position: sticky;
+    top: 0px;
+    background-color: rgb(199, 173, 141);
+}
